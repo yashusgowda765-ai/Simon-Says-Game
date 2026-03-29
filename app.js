@@ -61,13 +61,13 @@ function btnPress () {
     let btn = this;
     userFlash(btn);
 
-    userColor = btn.getAttribute("id");
+    let userColor = btn.getAttribute("id");
    userSeq.push(userColor);
 
    checkAns(userSeq.length-1);
 }
 let allBtns = document.querySelectorAll(".btn");
-for (btn of allBtns)  {
+for (let btn of allBtns)  {
    btn.addEventListener("click", btnPress);
 }
 function reset() {
